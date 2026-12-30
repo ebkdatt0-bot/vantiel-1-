@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080809">
+  <meta name="description" content="VANTIEL is a personal style system for building outfits around your wardrobe, your taste and your own rules.">
+  <title>VANTIEL — Find Your Mode</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="navbar" aria-label="Main navigation">
+    <a href="index.html" class="logo" aria-label="VANTIEL home">VANTIEL</a>
+    <div class="nav-links">
+      <a class="active" aria-current="page" href="index.html">Home</a>
+      <a href="generator.html">Generator</a>
+      <a href="wardrobe.html">Wardrobe</a>
+      <a href="inspo.html">AI Stylist</a>
+      <a href="shop.html">Discover</a>
+      <a href="plans.html">Plans</a>
+      <a href="account.html">Account</a>
+    </div>
+  </nav>
+  <main id="main">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">PERSONAL STYLE / INTELLIGENCE</p>
+        <h1>FIND YOUR<br><span>MODE.</span></h1>
+        <p class="hero-text">Your wardrobe. Your references. Your taste. VANTIEL helps turn the pieces you own into outfits that feel intentional — not random.</p>
+        <div class="hero-buttons">
+          <a class="btn primary" href="generator.html">BUILD A LOOK <span aria-hidden="true">↗</span></a>
+          <a class="btn secondary" href="wardrobe.html">OPEN MY WARDROBE</a>
+        </div>
+        <p style="margin-top:22px;font-size:10px;letter-spacing:.12em;color:#77747f">A PERSONAL STYLE SYSTEM — CURRENTLY IN DEVELOPMENT</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-frame"><div class="art-orbit"></div><div class="art-mark">V.</div></div>
+        <div class="art-caption">STYLE IS A LANGUAGE / 001</div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-header"><p class="eyebrow">THE VANTIEL METHOD</p><h2>LESS GUESSING.<br><span>MORE INTENTION.</span></h2><p>Build a system around your actual clothes, then use it to explore what works next.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-number">01 / ORGANIZE</div><h3>YOUR WARDROBE</h3><p>Build a digital record of the pieces you own, with photos, colors and categories.</p><a href="wardrobe.html">BUILD YOUR CLOSET ↗</a></article>
+        <article class="feature-card"><div class="feature-number">02 / GENERATE</div><h3>YOUR OUTFITS</h3><p>Set the aesthetic, occasion and silhouette. Generate looks around your preferences.</p><a href="generator.html">CREATE A LOOK ↗</a></article>
+        <article class="feature-card"><div class="feature-number">03 / REFINE</div><h3>YOUR DIRECTION</h3><p>Use the AI stylist to explore combinations, color choices and styling details.</p><a href="inspo.html">OPEN THE STYLIST ↗</a></article>
+        <article class="feature-card"><div class="feature-number">04 / DISCOVER</div><h3>WHAT COMES NEXT</h3><p>Explore style references and identify pieces that could complement your wardrobe.</p><a href="shop.html">EXPLORE ↗</a></article>
+      </div>
+    </section>
+    <section class="section dark-section">
+      <div class="cta-box"><p class="eyebrow">START WITH WHAT YOU OWN</p><h2>MAKE YOUR<br><span>WARDROBE WORK.</span></h2><p>Start by adding a few pieces. The more useful your wardrobe data becomes, the more relevant your outfit suggestions can be.</p><a class="btn primary" href="wardrobe.html" style="margin-top:26px">ADD YOUR FIRST PIECE ↗</a></div>
+    </section>
+  </main>
+  <footer class="footer" data-footer></footer>
+  <script src="app.js"></script>
+</body>
+</html>

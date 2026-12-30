@@ -1,0 +1,16 @@
+{
+  "name": "vantiel",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.4"
+  },
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel"
+  },
+  "devDependencies": {
+    "vercel": "^41.7.0"
+  }
+}
